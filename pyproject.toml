@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sns-optimizer"
+version = "0.1.0"
+description = "ポスト→インプチェック→改善→ループ で SNS 投稿を最適化する MVP"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+x = ["tweepy>=4.14"]
+claude = ["anthropic>=0.40"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+sns-optimizer = "sns_optimizer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sns_optimizer*"]
