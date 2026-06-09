@@ -7,3 +7,6 @@ dist/
 .venv/
 venv/
 data/history.json
+.coverage
+.coverage.*
+htmlcov/
